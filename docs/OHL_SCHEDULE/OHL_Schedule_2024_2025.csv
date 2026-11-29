@@ -1,9 +1,4 @@
 Date,Time,HomeTeam,HomeGoals,AwayTeam,AwayGoals,GameID
-2026-02-08,2:00 pm,North Bay Battalion,4,Barrie Colts,7,28658
-2026-02-08,2:05 pm,Kingston Frontenacs,2,Brantford Bulldogs,5,28657
-2026-02-08,2:05 pm,Oshawa Generals,3,Sudbury Wolves,4,28659
-2026-02-08,2:07 pm,Soo Greyhounds,5,Windsor Spitfires,2,28661
-2026-02-08,3:00 pm,Ottawa 67's,5,Owen Sound Attack,4,28660
 2026-02-09,7:00 pm,Niagara IceDogs,3,Guelph Storm,6,28558
 2026-02-10,7:00 pm,Kitchener Rangers,5,London Knights,2,28662
 2026-02-11,6:30 pm,London Knights,2,Guelph Storm,4,28665
@@ -565,10 +560,10 @@ Date,Time,HomeTeam,HomeGoals,AwayTeam,AwayGoals,GameID
 2026-11-28,7:05 pm,Saginaw Spirit,4,Soo Greyhounds,3,29256
 2026-11-28,7:05 pm,Sudbury Wolves,4,Oshawa Generals,0,29257
 2026-11-28,7:30 pm,Barrie Colts,2,Kingston Frontenacs,0,29250
-2026-11-29,2:00 pm,North Bay Battalion,0,Brampton Steelheads,0,29259
-2026-11-29,2:05 pm,Sarnia Sting,0,Saginaw Spirit,0,29261
-2026-11-29,2:07 pm,Guelph Storm,0,Ottawa 67's,0,29258
-2026-11-29,3:00 pm,Owen Sound Attack,0,Kingston Frontenacs,0,29260
+2026-11-29,2:00 pm,North Bay Battalion,3,Brampton Steelheads,2,29259
+2026-11-29,2:05 pm,Sarnia Sting,4,Saginaw Spirit,2,29261
+2026-11-29,2:07 pm,Guelph Storm,6,Ottawa 67's,0,29258
+2026-11-29,3:00 pm,Owen Sound Attack,3,Kingston Frontenacs,1,29260
 2026-12-03,7:00 pm,Barrie Colts,0,Soo Greyhounds,0,29262
 2026-12-03,7:00 pm,Niagara IceDogs,0,Brampton Steelheads,0,29263
 2026-12-03,7:00 pm,North Bay Battalion,0,Erie Otters,0,29264
