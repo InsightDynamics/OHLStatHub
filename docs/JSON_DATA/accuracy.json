@@ -1,26 +1,6 @@
 {
     "daily_accuracies": [
         {
-            "date": "2026-02-09",
-            "accuracy": 0.0,
-            "correct_predictions": 0,
-            "total_games": 1,
-            "game_details": [
-                {
-                    "home_team": "Niagara IceDogs",
-                    "away_team": "Guelph Storm",
-                    "predicted_winner": "Niagara IceDogs",
-                    "actual_winner": "Guelph Storm",
-                    "home_score": 3,
-                    "away_score": 6,
-                    "odds": {
-                        "Niagara IceDogs": "-147",
-                        "Guelph Storm": "+119"
-                    }
-                }
-            ]
-        },
-        {
             "date": "2026-02-10",
             "accuracy": 0.0,
             "correct_predictions": 0,
@@ -3457,13 +3437,13 @@
             ]
         }
     ],
-    "total_accuracy": 56.2,
+    "total_accuracy": 56.4,
     "tossup_accuracy": 58.3,
-    "non_tossup_accuracy": 56.0,
+    "non_tossup_accuracy": 56.2,
     "total_correct": 136,
-    "total_games": 242,
+    "total_games": 241,
     "tossup_correct": 14,
     "tossup_games": 24,
     "non_tossup_correct": 122,
-    "non_tossup_games": 218
+    "non_tossup_games": 217
 }
