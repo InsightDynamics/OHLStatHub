@@ -1,18 +1,5 @@
 [
     {
-        "date": "2026-02-10",
-        "home_team": "Kitchener Rangers",
-        "away_team": "London Knights",
-        "predicted_winner": "London Knights",
-        "actual_winner": "Kitchener Rangers",
-        "home_score": 5,
-        "away_score": 2,
-        "odds": {
-            "Kitchener Rangers": "+130",
-            "London Knights": "-162"
-        }
-    },
-    {
         "date": "2026-02-11",
         "home_team": "London Knights",
         "away_team": "Guelph Storm",
