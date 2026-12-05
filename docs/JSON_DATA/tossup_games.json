@@ -1,18 +1,5 @@
 [
     {
-        "date": "2026-02-11",
-        "home_team": "Soo Greyhounds",
-        "away_team": "Sudbury Wolves",
-        "predicted_winner": "Sudbury Wolves",
-        "actual_winner": "Soo Greyhounds",
-        "home_score": 4,
-        "away_score": 2,
-        "odds": {
-            "Soo Greyhounds": "-103",
-            "Sudbury Wolves": "-119"
-        }
-    },
-    {
         "date": "2026-02-16",
         "home_team": "Sudbury Wolves",
         "away_team": "Niagara IceDogs",
