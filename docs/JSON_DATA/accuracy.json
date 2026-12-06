@@ -1,74 +1,6 @@
 {
     "daily_accuracies": [
         {
-            "date": "2026-02-12",
-            "accuracy": 40.0,
-            "correct_predictions": 2,
-            "total_games": 5,
-            "game_details": [
-                {
-                    "home_team": "Barrie Colts",
-                    "away_team": "Kingston Frontenacs",
-                    "predicted_winner": "Kingston Frontenacs",
-                    "actual_winner": "Barrie Colts",
-                    "home_score": 6,
-                    "away_score": 3,
-                    "odds": {
-                        "Barrie Colts": "+130",
-                        "Kingston Frontenacs": "-161"
-                    }
-                },
-                {
-                    "home_team": "Niagara IceDogs",
-                    "away_team": "Owen Sound Attack",
-                    "predicted_winner": "Niagara IceDogs",
-                    "actual_winner": "Niagara IceDogs",
-                    "home_score": 6,
-                    "away_score": 3,
-                    "odds": {
-                        "Niagara IceDogs": "-157",
-                        "Owen Sound Attack": "+126"
-                    }
-                },
-                {
-                    "home_team": "North Bay Battalion",
-                    "away_team": "Brampton Steelheads",
-                    "predicted_winner": "Brampton Steelheads",
-                    "actual_winner": "North Bay Battalion",
-                    "home_score": 3,
-                    "away_score": 2,
-                    "odds": {
-                        "North Bay Battalion": "+245",
-                        "Brampton Steelheads": "-322"
-                    }
-                },
-                {
-                    "home_team": "Peterborough Petes",
-                    "away_team": "Ottawa 67's",
-                    "predicted_winner": "Ottawa 67's",
-                    "actual_winner": "Peterborough Petes",
-                    "home_score": 7,
-                    "away_score": 3,
-                    "odds": {
-                        "Peterborough Petes": "+166",
-                        "Ottawa 67's": "-210"
-                    }
-                },
-                {
-                    "home_team": "Windsor Spitfires",
-                    "away_team": "Sarnia Sting",
-                    "predicted_winner": "Windsor Spitfires",
-                    "actual_winner": "Windsor Spitfires",
-                    "home_score": 6,
-                    "away_score": 4,
-                    "odds": {
-                        "Windsor Spitfires": "-349",
-                        "Sarnia Sting": "+263"
-                    }
-                }
-            ]
-        },
-        {
             "date": "2026-02-13",
             "accuracy": 71.4,
             "correct_predictions": 5,
@@ -3349,13 +3281,13 @@
             ]
         }
     ],
-    "total_accuracy": 57.0,
+    "total_accuracy": 57.4,
     "tossup_accuracy": 60.9,
-    "non_tossup_accuracy": 56.6,
-    "total_correct": 134,
-    "total_games": 235,
+    "non_tossup_accuracy": 57.0,
+    "total_correct": 132,
+    "total_games": 230,
     "tossup_correct": 14,
     "tossup_games": 23,
-    "non_tossup_correct": 120,
-    "non_tossup_games": 212
+    "non_tossup_correct": 118,
+    "non_tossup_games": 207
 }
