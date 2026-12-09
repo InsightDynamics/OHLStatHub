@@ -1,74 +1,6 @@
 {
     "daily_accuracies": [
         {
-            "date": "2026-02-14",
-            "accuracy": 100.0,
-            "correct_predictions": 5,
-            "total_games": 5,
-            "game_details": [
-                {
-                    "home_team": "Ottawa 67's",
-                    "away_team": "Kitchener Rangers",
-                    "predicted_winner": "Kitchener Rangers",
-                    "actual_winner": "Kitchener Rangers",
-                    "home_score": 0,
-                    "away_score": 2,
-                    "odds": {
-                        "Ottawa 67's": "+188",
-                        "Kitchener Rangers": "-239"
-                    }
-                },
-                {
-                    "home_team": "Brantford Bulldogs",
-                    "away_team": "Guelph Storm",
-                    "predicted_winner": "Brantford Bulldogs",
-                    "actual_winner": "Brantford Bulldogs",
-                    "home_score": 4,
-                    "away_score": 2,
-                    "odds": {
-                        "Brantford Bulldogs": "-241",
-                        "Guelph Storm": "+189"
-                    }
-                },
-                {
-                    "home_team": "Erie Otters",
-                    "away_team": "Flint Firebirds",
-                    "predicted_winner": "Erie Otters",
-                    "actual_winner": "Erie Otters",
-                    "home_score": 6,
-                    "away_score": 4,
-                    "odds": {
-                        "Erie Otters": "-128",
-                        "Flint Firebirds": "+103"
-                    }
-                },
-                {
-                    "home_team": "Owen Sound Attack",
-                    "away_team": "Soo Greyhounds",
-                    "predicted_winner": "Soo Greyhounds",
-                    "actual_winner": "Soo Greyhounds",
-                    "home_score": 5,
-                    "away_score": 6,
-                    "odds": {
-                        "Owen Sound Attack": "+127",
-                        "Soo Greyhounds": "-158"
-                    }
-                },
-                {
-                    "home_team": "Saginaw Spirit",
-                    "away_team": "Windsor Spitfires",
-                    "predicted_winner": "Windsor Spitfires",
-                    "actual_winner": "Windsor Spitfires",
-                    "home_score": 2,
-                    "away_score": 4,
-                    "odds": {
-                        "Saginaw Spirit": "+101",
-                        "Windsor Spitfires": "-125"
-                    }
-                }
-            ]
-        },
-        {
             "date": "2026-02-15",
             "accuracy": 0.0,
             "correct_predictions": 0,
@@ -3189,13 +3121,13 @@
             ]
         }
     ],
-    "total_accuracy": 57.0,
+    "total_accuracy": 56.0,
     "tossup_accuracy": 60.9,
-    "non_tossup_accuracy": 56.5,
-    "total_correct": 127,
-    "total_games": 223,
+    "non_tossup_accuracy": 55.4,
+    "total_correct": 122,
+    "total_games": 218,
     "tossup_correct": 14,
     "tossup_games": 23,
-    "non_tossup_correct": 113,
-    "non_tossup_games": 200
+    "non_tossup_correct": 108,
+    "non_tossup_games": 195
 }
