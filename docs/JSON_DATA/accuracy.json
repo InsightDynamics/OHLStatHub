@@ -1,26 +1,6 @@
 {
     "daily_accuracies": [
         {
-            "date": "2026-02-15",
-            "accuracy": 0.0,
-            "correct_predictions": 0,
-            "total_games": 1,
-            "game_details": [
-                {
-                    "home_team": "North Bay Battalion",
-                    "away_team": "Niagara IceDogs",
-                    "predicted_winner": "Niagara IceDogs",
-                    "actual_winner": "North Bay Battalion",
-                    "home_score": 9,
-                    "away_score": 1,
-                    "odds": {
-                        "North Bay Battalion": "+146",
-                        "Niagara IceDogs": "-183"
-                    }
-                }
-            ]
-        },
-        {
             "date": "2026-02-16",
             "accuracy": 40.0,
             "correct_predictions": 4,
@@ -3121,13 +3101,13 @@
             ]
         }
     ],
-    "total_accuracy": 56.0,
+    "total_accuracy": 56.2,
     "tossup_accuracy": 60.9,
-    "non_tossup_accuracy": 55.4,
+    "non_tossup_accuracy": 55.7,
     "total_correct": 122,
-    "total_games": 218,
+    "total_games": 217,
     "tossup_correct": 14,
     "tossup_games": 23,
     "non_tossup_correct": 108,
-    "non_tossup_games": 195
+    "non_tossup_games": 194
 }

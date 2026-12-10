@@ -1,18 +1,5 @@
 [
     {
-        "date": "2026-02-15",
-        "home_team": "North Bay Battalion",
-        "away_team": "Niagara IceDogs",
-        "predicted_winner": "Niagara IceDogs",
-        "actual_winner": "North Bay Battalion",
-        "home_score": 9,
-        "away_score": 1,
-        "odds": {
-            "North Bay Battalion": "+146",
-            "Niagara IceDogs": "-183"
-        }
-    },
-    {
         "date": "2026-02-16",
         "home_team": "Brampton Steelheads",
         "away_team": "North Bay Battalion",
