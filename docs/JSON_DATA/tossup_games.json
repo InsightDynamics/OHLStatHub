@@ -1,18 +1,5 @@
 [
     {
-        "date": "2026-02-16",
-        "home_team": "Sudbury Wolves",
-        "away_team": "Niagara IceDogs",
-        "predicted_winner": "Sudbury Wolves",
-        "actual_winner": "Sudbury Wolves",
-        "home_score": 6,
-        "away_score": 2,
-        "odds": {
-            "Sudbury Wolves": "-120",
-            "Niagara IceDogs": "-103"
-        }
-    },
-    {
         "date": "2026-02-21",
         "home_team": "Flint Firebirds",
         "away_team": "Sudbury Wolves",
