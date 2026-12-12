@@ -1,38 +1,6 @@
 {
     "daily_accuracies": [
         {
-            "date": "2026-02-18",
-            "accuracy": 100.0,
-            "correct_predictions": 2,
-            "total_games": 2,
-            "game_details": [
-                {
-                    "home_team": "Brantford Bulldogs",
-                    "away_team": "Oshawa Generals",
-                    "predicted_winner": "Brantford Bulldogs",
-                    "actual_winner": "Brantford Bulldogs",
-                    "home_score": 4,
-                    "away_score": 2,
-                    "odds": {
-                        "Brantford Bulldogs": "-135",
-                        "Oshawa Generals": "+109"
-                    }
-                },
-                {
-                    "home_team": "Sarnia Sting",
-                    "away_team": "Guelph Storm",
-                    "predicted_winner": "Guelph Storm",
-                    "actual_winner": "Guelph Storm",
-                    "home_score": 2,
-                    "away_score": 3,
-                    "odds": {
-                        "Sarnia Sting": "+112",
-                        "Guelph Storm": "-138"
-                    }
-                }
-            ]
-        },
-        {
             "date": "2026-02-19",
             "accuracy": 100.0,
             "correct_predictions": 3,
@@ -2973,13 +2941,13 @@
             ]
         }
     ],
-    "total_accuracy": 57.0,
+    "total_accuracy": 56.6,
     "tossup_accuracy": 59.1,
-    "non_tossup_accuracy": 56.8,
-    "total_correct": 118,
-    "total_games": 207,
+    "non_tossup_accuracy": 56.3,
+    "total_correct": 116,
+    "total_games": 205,
     "tossup_correct": 13,
     "tossup_games": 22,
-    "non_tossup_correct": 105,
-    "non_tossup_games": 185
+    "non_tossup_correct": 103,
+    "non_tossup_games": 183
 }
