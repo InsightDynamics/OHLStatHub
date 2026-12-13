@@ -1,7 +1,4 @@
 Date,Time,HomeTeam,HomeGoals,AwayTeam,AwayGoals,GameID
-2026-02-19,7:00 pm,Barrie Colts,4,Owen Sound Attack,3,28698
-2026-02-19,7:05 pm,Peterborough Petes,4,North Bay Battalion,5,28699
-2026-02-19,7:05 pm,Saginaw Spirit,2,Sudbury Wolves,1,28700
 2026-02-20,7:00 pm,Brampton Steelheads,1,Peterborough Petes,4,28701
 2026-02-20,7:00 pm,Erie Otters,3,Oshawa Generals,4,28702
 2026-02-20,7:00 pm,Kitchener Rangers,3,Windsor Spitfires,0,28704
@@ -572,12 +569,12 @@ Date,Time,HomeTeam,HomeGoals,AwayTeam,AwayGoals,GameID
 2026-12-12,7:00 pm,Flint Firebirds,3,Guelph Storm,4,29305
 2026-12-12,7:00 pm,Niagara IceDogs,6,North Bay Battalion,7,29306
 2026-12-12,7:30 pm,Barrie Colts,1,Windsor Spitfires,4,29303
-2026-12-13,2:00 pm,Brantford Bulldogs,0,North Bay Battalion,0,29307
-2026-12-13,2:05 pm,Peterborough Petes,0,Brampton Steelheads,0,29310
-2026-12-13,2:05 pm,Sarnia Sting,0,Ottawa 67's,0,29311
-2026-12-13,2:05 pm,Sudbury Wolves,0,Kingston Frontenacs,0,29313
-2026-12-13,2:07 pm,Soo Greyhounds,0,Owen Sound Attack,0,29312
-2026-12-13,4:00 pm,Erie Otters,0,London Knights,0,29308
+2026-12-13,2:00 pm,Brantford Bulldogs,3,North Bay Battalion,4,29307
+2026-12-13,2:05 pm,Peterborough Petes,4,Brampton Steelheads,2,29310
+2026-12-13,2:05 pm,Sarnia Sting,3,Ottawa 67's,1,29311
+2026-12-13,2:05 pm,Sudbury Wolves,4,Kingston Frontenacs,3,29313
+2026-12-13,2:07 pm,Soo Greyhounds,5,Owen Sound Attack,4,29312
+2026-12-13,4:00 pm,Erie Otters,2,London Knights,5,29308
 2026-12-13,6:05 pm,Oshawa Generals,0,Windsor Spitfires,0,29309
 2026-12-16,7:00 pm,Owen Sound Attack,0,Flint Firebirds,0,29314
 2026-12-16,7:05 pm,Sarnia Sting,0,Saginaw Spirit,0,29315

@@ -1,44 +1,5 @@
 [
     {
-        "date": "2026-02-19",
-        "home_team": "Barrie Colts",
-        "away_team": "Owen Sound Attack",
-        "predicted_winner": "Barrie Colts",
-        "actual_winner": "Barrie Colts",
-        "home_score": 4,
-        "away_score": 3,
-        "odds": {
-            "Barrie Colts": "-197",
-            "Owen Sound Attack": "+157"
-        }
-    },
-    {
-        "date": "2026-02-19",
-        "home_team": "Peterborough Petes",
-        "away_team": "North Bay Battalion",
-        "predicted_winner": "North Bay Battalion",
-        "actual_winner": "North Bay Battalion",
-        "home_score": 4,
-        "away_score": 5,
-        "odds": {
-            "Peterborough Petes": "+159",
-            "North Bay Battalion": "-200"
-        }
-    },
-    {
-        "date": "2026-02-19",
-        "home_team": "Saginaw Spirit",
-        "away_team": "Sudbury Wolves",
-        "predicted_winner": "Saginaw Spirit",
-        "actual_winner": "Saginaw Spirit",
-        "home_score": 2,
-        "away_score": 1,
-        "odds": {
-            "Saginaw Spirit": "-168",
-            "Sudbury Wolves": "+135"
-        }
-    },
-    {
         "date": "2026-02-20",
         "home_team": "Brampton Steelheads",
         "away_team": "Peterborough Petes",
