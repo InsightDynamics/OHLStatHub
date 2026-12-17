@@ -1,18 +1,5 @@
 [
     {
-        "date": "2026-02-21",
-        "home_team": "Flint Firebirds",
-        "away_team": "Sudbury Wolves",
-        "predicted_winner": "Sudbury Wolves",
-        "actual_winner": "Sudbury Wolves",
-        "home_score": 5,
-        "away_score": 6,
-        "odds": {
-            "Flint Firebirds": "-101",
-            "Sudbury Wolves": "-122"
-        }
-    },
-    {
         "date": "2026-02-22",
         "home_team": "Ottawa 67's",
         "away_team": "North Bay Battalion",
