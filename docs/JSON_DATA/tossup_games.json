@@ -1,18 +1,5 @@
 [
     {
-        "date": "2026-02-22",
-        "home_team": "Ottawa 67's",
-        "away_team": "North Bay Battalion",
-        "predicted_winner": "Ottawa 67's",
-        "actual_winner": "North Bay Battalion",
-        "home_score": 2,
-        "away_score": 4,
-        "odds": {
-            "Ottawa 67's": "-116",
-            "North Bay Battalion": "-106"
-        }
-    },
-    {
         "date": "2026-02-25",
         "home_team": "Brantford Bulldogs",
         "away_team": "Brampton Steelheads",
