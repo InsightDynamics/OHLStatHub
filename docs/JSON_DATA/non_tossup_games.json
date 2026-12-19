@@ -1,31 +1,5 @@
 [
     {
-        "date": "2026-02-25",
-        "home_team": "Guelph Storm",
-        "away_team": "Kitchener Rangers",
-        "predicted_winner": "Kitchener Rangers",
-        "actual_winner": "Kitchener Rangers",
-        "home_score": 4,
-        "away_score": 5,
-        "odds": {
-            "Guelph Storm": "+159",
-            "Kitchener Rangers": "-200"
-        }
-    },
-    {
-        "date": "2026-02-25",
-        "home_team": "Owen Sound Attack",
-        "away_team": "Oshawa Generals",
-        "predicted_winner": "Oshawa Generals",
-        "actual_winner": "Oshawa Generals",
-        "home_score": 2,
-        "away_score": 3,
-        "odds": {
-            "Owen Sound Attack": "+167",
-            "Oshawa Generals": "-210"
-        }
-    },
-    {
         "date": "2026-02-26",
         "home_team": "Niagara IceDogs",
         "away_team": "Erie Otters",

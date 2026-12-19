@@ -1,62 +1,6 @@
 {
     "daily_accuracies": [
         {
-            "date": "2026-02-25",
-            "accuracy": 50.0,
-            "correct_predictions": 2,
-            "total_games": 4,
-            "game_details": [
-                {
-                    "home_team": "Guelph Storm",
-                    "away_team": "Kitchener Rangers",
-                    "predicted_winner": "Kitchener Rangers",
-                    "actual_winner": "Kitchener Rangers",
-                    "home_score": 4,
-                    "away_score": 5,
-                    "odds": {
-                        "Guelph Storm": "+159",
-                        "Kitchener Rangers": "-200"
-                    }
-                },
-                {
-                    "home_team": "Brantford Bulldogs",
-                    "away_team": "Brampton Steelheads",
-                    "predicted_winner": "Brampton Steelheads",
-                    "actual_winner": "Brantford Bulldogs",
-                    "home_score": 5,
-                    "away_score": 4,
-                    "odds": {
-                        "Brantford Bulldogs": "-105",
-                        "Brampton Steelheads": "-117"
-                    }
-                },
-                {
-                    "home_team": "Owen Sound Attack",
-                    "away_team": "Oshawa Generals",
-                    "predicted_winner": "Oshawa Generals",
-                    "actual_winner": "Oshawa Generals",
-                    "home_score": 2,
-                    "away_score": 3,
-                    "odds": {
-                        "Owen Sound Attack": "+167",
-                        "Oshawa Generals": "-210"
-                    }
-                },
-                {
-                    "home_team": "Sudbury Wolves",
-                    "away_team": "Soo Greyhounds",
-                    "predicted_winner": "Sudbury Wolves",
-                    "actual_winner": "Soo Greyhounds",
-                    "home_score": 2,
-                    "away_score": 5,
-                    "odds": {
-                        "Sudbury Wolves": "-119",
-                        "Soo Greyhounds": "-103"
-                    }
-                }
-            ]
-        },
-        {
             "date": "2026-02-26",
             "accuracy": 25.0,
             "correct_predictions": 1,
@@ -2633,13 +2577,13 @@
             ]
         }
     ],
-    "total_accuracy": 58.2,
-    "tossup_accuracy": 60.0,
-    "non_tossup_accuracy": 58.0,
-    "total_correct": 106,
-    "total_games": 182,
+    "total_accuracy": 58.4,
+    "tossup_accuracy": 66.7,
+    "non_tossup_accuracy": 57.5,
+    "total_correct": 104,
+    "total_games": 178,
     "tossup_correct": 12,
-    "tossup_games": 20,
-    "non_tossup_correct": 94,
-    "non_tossup_games": 162
+    "tossup_games": 18,
+    "non_tossup_correct": 92,
+    "non_tossup_games": 160
 }
