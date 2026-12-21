@@ -1,98 +1,6 @@
 {
     "daily_accuracies": [
         {
-            "date": "2026-02-27",
-            "accuracy": 57.1,
-            "correct_predictions": 4,
-            "total_games": 7,
-            "game_details": [
-                {
-                    "home_team": "Brantford Bulldogs",
-                    "away_team": "Oshawa Generals",
-                    "predicted_winner": "Brantford Bulldogs",
-                    "actual_winner": "Brantford Bulldogs",
-                    "home_score": 7,
-                    "away_score": 3,
-                    "odds": {
-                        "Brantford Bulldogs": "-135",
-                        "Oshawa Generals": "+109"
-                    }
-                },
-                {
-                    "home_team": "Kitchener Rangers",
-                    "away_team": "Brampton Steelheads",
-                    "predicted_winner": "Brampton Steelheads",
-                    "actual_winner": "Kitchener Rangers",
-                    "home_score": 8,
-                    "away_score": 2,
-                    "odds": {
-                        "Kitchener Rangers": "+113",
-                        "Brampton Steelheads": "-140"
-                    }
-                },
-                {
-                    "home_team": "London Knights",
-                    "away_team": "Windsor Spitfires",
-                    "predicted_winner": "London Knights",
-                    "actual_winner": "Windsor Spitfires",
-                    "home_score": 1,
-                    "away_score": 6,
-                    "odds": {
-                        "London Knights": "-120",
-                        "Windsor Spitfires": "-103"
-                    }
-                },
-                {
-                    "home_team": "Sarnia Sting",
-                    "away_team": "Barrie Colts",
-                    "predicted_winner": "Barrie Colts",
-                    "actual_winner": "Barrie Colts",
-                    "home_score": 1,
-                    "away_score": 2,
-                    "odds": {
-                        "Sarnia Sting": "+182",
-                        "Barrie Colts": "-231"
-                    }
-                },
-                {
-                    "home_team": "Sudbury Wolves",
-                    "away_team": "North Bay Battalion",
-                    "predicted_winner": "Sudbury Wolves",
-                    "actual_winner": "North Bay Battalion",
-                    "home_score": 3,
-                    "away_score": 6,
-                    "odds": {
-                        "Sudbury Wolves": "-198",
-                        "North Bay Battalion": "+158"
-                    }
-                },
-                {
-                    "home_team": "Guelph Storm",
-                    "away_team": "Niagara IceDogs",
-                    "predicted_winner": "Niagara IceDogs",
-                    "actual_winner": "Niagara IceDogs",
-                    "home_score": 2,
-                    "away_score": 3,
-                    "odds": {
-                        "Guelph Storm": "+119",
-                        "Niagara IceDogs": "-147"
-                    }
-                },
-                {
-                    "home_team": "Soo Greyhounds",
-                    "away_team": "Kingston Frontenacs",
-                    "predicted_winner": "Kingston Frontenacs",
-                    "actual_winner": "Kingston Frontenacs",
-                    "home_score": 3,
-                    "away_score": 6,
-                    "odds": {
-                        "Soo Greyhounds": "+160",
-                        "Kingston Frontenacs": "-202"
-                    }
-                }
-            ]
-        },
-        {
             "date": "2026-02-28",
             "accuracy": 80.0,
             "correct_predictions": 4,
@@ -2521,13 +2429,13 @@
             ]
         }
     ],
-    "total_accuracy": 59.2,
-    "tossup_accuracy": 66.7,
-    "non_tossup_accuracy": 58.3,
-    "total_correct": 103,
-    "total_games": 174,
+    "total_accuracy": 59.3,
+    "tossup_accuracy": 70.6,
+    "non_tossup_accuracy": 58.0,
+    "total_correct": 99,
+    "total_games": 167,
     "tossup_correct": 12,
-    "tossup_games": 18,
-    "non_tossup_correct": 91,
-    "non_tossup_games": 156
+    "tossup_games": 17,
+    "non_tossup_correct": 87,
+    "non_tossup_games": 150
 }

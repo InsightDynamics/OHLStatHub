@@ -1,18 +1,5 @@
 [
     {
-        "date": "2026-02-27",
-        "home_team": "London Knights",
-        "away_team": "Windsor Spitfires",
-        "predicted_winner": "London Knights",
-        "actual_winner": "Windsor Spitfires",
-        "home_score": 1,
-        "away_score": 6,
-        "odds": {
-            "London Knights": "-120",
-            "Windsor Spitfires": "-103"
-        }
-    },
-    {
         "date": "2026-03-01",
         "home_team": "Sarnia Sting",
         "away_team": "Ottawa 67's",
