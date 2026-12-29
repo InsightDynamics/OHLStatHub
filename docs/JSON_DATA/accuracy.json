@@ -1,74 +1,6 @@
 {
     "daily_accuracies": [
         {
-            "date": "2026-02-28",
-            "accuracy": 80.0,
-            "correct_predictions": 4,
-            "total_games": 5,
-            "game_details": [
-                {
-                    "home_team": "Brampton Steelheads",
-                    "away_team": "London Knights",
-                    "predicted_winner": "London Knights",
-                    "actual_winner": "London Knights",
-                    "home_score": 0,
-                    "away_score": 5,
-                    "odds": {
-                        "Brampton Steelheads": "+104",
-                        "London Knights": "-128"
-                    }
-                },
-                {
-                    "home_team": "Erie Otters",
-                    "away_team": "Owen Sound Attack",
-                    "predicted_winner": "Erie Otters",
-                    "actual_winner": "Owen Sound Attack",
-                    "home_score": 4,
-                    "away_score": 5,
-                    "odds": {
-                        "Erie Otters": "-177",
-                        "Owen Sound Attack": "+142"
-                    }
-                },
-                {
-                    "home_team": "Flint Firebirds",
-                    "away_team": "Ottawa 67's",
-                    "predicted_winner": "Flint Firebirds",
-                    "actual_winner": "Flint Firebirds",
-                    "home_score": 4,
-                    "away_score": 3,
-                    "odds": {
-                        "Flint Firebirds": "-171",
-                        "Ottawa 67's": "+137"
-                    }
-                },
-                {
-                    "home_team": "Saginaw Spirit",
-                    "away_team": "Peterborough Petes",
-                    "predicted_winner": "Saginaw Spirit",
-                    "actual_winner": "Saginaw Spirit",
-                    "home_score": 5,
-                    "away_score": 2,
-                    "odds": {
-                        "Saginaw Spirit": "-594",
-                        "Peterborough Petes": "+409"
-                    }
-                },
-                {
-                    "home_team": "Windsor Spitfires",
-                    "away_team": "Barrie Colts",
-                    "predicted_winner": "Windsor Spitfires",
-                    "actual_winner": "Windsor Spitfires",
-                    "home_score": 3,
-                    "away_score": 0,
-                    "odds": {
-                        "Windsor Spitfires": "-163",
-                        "Barrie Colts": "+131"
-                    }
-                }
-            ]
-        },
-        {
             "date": "2026-03-01",
             "accuracy": 28.6,
             "correct_predictions": 2,
@@ -2429,13 +2361,13 @@
             ]
         }
     ],
-    "total_accuracy": 59.3,
+    "total_accuracy": 58.6,
     "tossup_accuracy": 70.6,
-    "non_tossup_accuracy": 58.0,
-    "total_correct": 99,
-    "total_games": 167,
+    "non_tossup_accuracy": 57.2,
+    "total_correct": 95,
+    "total_games": 162,
     "tossup_correct": 12,
     "tossup_games": 17,
-    "non_tossup_correct": 87,
-    "non_tossup_games": 150
+    "non_tossup_correct": 83,
+    "non_tossup_games": 145
 }
