@@ -1,98 +1,6 @@
 {
     "daily_accuracies": [
         {
-            "date": "2026-03-01",
-            "accuracy": 28.6,
-            "correct_predictions": 2,
-            "total_games": 7,
-            "game_details": [
-                {
-                    "home_team": "Kitchener Rangers",
-                    "away_team": "London Knights",
-                    "predicted_winner": "London Knights",
-                    "actual_winner": "Kitchener Rangers",
-                    "home_score": 4,
-                    "away_score": 1,
-                    "odds": {
-                        "Kitchener Rangers": "+130",
-                        "London Knights": "-162"
-                    }
-                },
-                {
-                    "home_team": "North Bay Battalion",
-                    "away_team": "Niagara IceDogs",
-                    "predicted_winner": "Niagara IceDogs",
-                    "actual_winner": "North Bay Battalion",
-                    "home_score": 5,
-                    "away_score": 0,
-                    "odds": {
-                        "North Bay Battalion": "+146",
-                        "Niagara IceDogs": "-183"
-                    }
-                },
-                {
-                    "home_team": "Sarnia Sting",
-                    "away_team": "Ottawa 67's",
-                    "predicted_winner": "Ottawa 67's",
-                    "actual_winner": "Ottawa 67's",
-                    "home_score": 0,
-                    "away_score": 5,
-                    "odds": {
-                        "Sarnia Sting": "-106",
-                        "Ottawa 67's": "-117"
-                    }
-                },
-                {
-                    "home_team": "Sudbury Wolves",
-                    "away_team": "Kingston Frontenacs",
-                    "predicted_winner": "Kingston Frontenacs",
-                    "actual_winner": "Sudbury Wolves",
-                    "home_score": 5,
-                    "away_score": 3,
-                    "odds": {
-                        "Sudbury Wolves": "+149",
-                        "Kingston Frontenacs": "-187"
-                    }
-                },
-                {
-                    "home_team": "Erie Otters",
-                    "away_team": "Owen Sound Attack",
-                    "predicted_winner": "Erie Otters",
-                    "actual_winner": "Owen Sound Attack",
-                    "home_score": 1,
-                    "away_score": 5,
-                    "odds": {
-                        "Erie Otters": "-177",
-                        "Owen Sound Attack": "+142"
-                    }
-                },
-                {
-                    "home_team": "Flint Firebirds",
-                    "away_team": "Peterborough Petes",
-                    "predicted_winner": "Flint Firebirds",
-                    "actual_winner": "Peterborough Petes",
-                    "home_score": 2,
-                    "away_score": 4,
-                    "odds": {
-                        "Flint Firebirds": "-332",
-                        "Peterborough Petes": "+252"
-                    }
-                },
-                {
-                    "home_team": "Oshawa Generals",
-                    "away_team": "Guelph Storm",
-                    "predicted_winner": "Oshawa Generals",
-                    "actual_winner": "Oshawa Generals",
-                    "home_score": 4,
-                    "away_score": 1,
-                    "odds": {
-                        "Oshawa Generals": "-197",
-                        "Guelph Storm": "+157"
-                    }
-                }
-            ]
-        },
-        {
             "date": "2026-03-04",
             "accuracy": 75.0,
             "correct_predictions": 3,
@@ -2361,13 +2269,13 @@
             ]
         }
     ],
-    "total_accuracy": 58.6,
-    "tossup_accuracy": 70.6,
-    "non_tossup_accuracy": 57.2,
-    "total_correct": 95,
-    "total_games": 162,
-    "tossup_correct": 12,
-    "tossup_games": 17,
-    "non_tossup_correct": 83,
-    "non_tossup_games": 145
+    "total_accuracy": 60.0,
+    "tossup_accuracy": 68.8,
+    "non_tossup_accuracy": 59.0,
+    "total_correct": 93,
+    "total_games": 155,
+    "tossup_correct": 11,
+    "tossup_games": 16,
+    "non_tossup_correct": 82,
+    "non_tossup_games": 139
 }

@@ -1,18 +1,5 @@
 [
     {
-        "date": "2026-03-01",
-        "home_team": "Sarnia Sting",
-        "away_team": "Ottawa 67's",
-        "predicted_winner": "Ottawa 67's",
-        "actual_winner": "Ottawa 67's",
-        "home_score": 0,
-        "away_score": 5,
-        "odds": {
-            "Sarnia Sting": "-106",
-            "Ottawa 67's": "-117"
-        }
-    },
-    {
         "date": "2026-03-04",
         "home_team": "Flint Firebirds",
         "away_team": "Soo Greyhounds",
