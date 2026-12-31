@@ -1,18 +1,5 @@
 [
     {
-        "date": "2026-03-04",
-        "home_team": "Flint Firebirds",
-        "away_team": "Soo Greyhounds",
-        "predicted_winner": "Soo Greyhounds",
-        "actual_winner": "Soo Greyhounds",
-        "home_score": 3,
-        "away_score": 4,
-        "odds": {
-            "Flint Firebirds": "-109",
-            "Soo Greyhounds": "-113"
-        }
-    },
-    {
         "date": "2026-03-06",
         "home_team": "Brantford Bulldogs",
         "away_team": "Saginaw Spirit",

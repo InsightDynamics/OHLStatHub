@@ -1,44 +1,5 @@
 [
     {
-        "date": "2026-03-04",
-        "home_team": "Brampton Steelheads",
-        "away_team": "Barrie Colts",
-        "predicted_winner": "Brampton Steelheads",
-        "actual_winner": "Barrie Colts",
-        "home_score": 2,
-        "away_score": 4,
-        "odds": {
-            "Brampton Steelheads": "-152",
-            "Barrie Colts": "+123"
-        }
-    },
-    {
-        "date": "2026-03-04",
-        "home_team": "London Knights",
-        "away_team": "Guelph Storm",
-        "predicted_winner": "London Knights",
-        "actual_winner": "London Knights",
-        "home_score": 5,
-        "away_score": 2,
-        "odds": {
-            "London Knights": "-298",
-            "Guelph Storm": "+229"
-        }
-    },
-    {
-        "date": "2026-03-04",
-        "home_team": "Sarnia Sting",
-        "away_team": "Kitchener Rangers",
-        "predicted_winner": "Kitchener Rangers",
-        "actual_winner": "Kitchener Rangers",
-        "home_score": 3,
-        "away_score": 6,
-        "odds": {
-            "Sarnia Sting": "+197",
-            "Kitchener Rangers": "-252"
-        }
-    },
-    {
         "date": "2026-03-05",
         "home_team": "Barrie Colts",
         "away_team": "Brantford Bulldogs",
